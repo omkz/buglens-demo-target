@@ -6,10 +6,7 @@ export default function CartPage() {
   const router = useRouter();
 
   function handleCheckout() {
-    router.prefetch("/checkout");
-    console.error("Checkout navigation did not occur", {
-      expectedPath: "/checkout",
-    });
+    router.push("/checkout");
   }
 
   return (
